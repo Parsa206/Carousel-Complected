@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fa">
+<html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,15 +12,39 @@
     <div class="header-org">
       <div class="header1">
         <ul>
-          <li>ترابرد به ایرانسل</li>
-          <li>بازارگاه ایرانسل</li>
-          <li>اخبار</li>
           <div class="jl">
-          <li class="l1">مشترکان سازمانی</li>
-          <li class="l2">مشترکان شخصی</li>
-        </div>
+            <li class="l2">مشترکان شخصی</li>
+            <li class="l1">مشترکان سازمانی</li>
+          </div>
+          <li>اخبار</li>
+          <li>بازارگاه ایرانسل</li>
+          <li>ترابرد به ایرانسل</li>
         </ul>
       </div>
+      <nav class="navbar navbar-expand-lg bg-warning">
+        <div class="container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+            <a class="navbar-brand" href="#">Hidden brand</a>
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Link</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2 rounded-5 bg-warning border-1b" type="search"  placeholder="جست و جو کنید..." aria-label="Search"/>
+            </form>
+          </div>
+        </div>
+      </nav>
     </div>
   </header>
   <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
