@@ -42,3 +42,13 @@
 .nav-item {
     font-size: 13px;
 }
+.icons-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.icons-bar .icon-link {
+    color: black;
+    font-size: 10px;
+    cursor: pointer;
+}
