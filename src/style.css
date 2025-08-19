@@ -43,11 +43,9 @@
     font-size: 13px;
 }
 .icons-bar {
-    display: flex;
-    align-items: center;
-    gap: 10px;
+    margin-right: 400px; 
 }
-.icons-bar .icon-link {
+.icon-link {
     color: black;
     font-size: 10px;
     cursor: pointer;
